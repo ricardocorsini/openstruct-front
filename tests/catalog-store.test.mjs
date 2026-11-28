@@ -39,7 +39,13 @@ test('uma consulta por sessão é compartilhada, com carregamento e data por apl
     states.some((state) => state.loading && state.attempts === 1),
     true,
   );
-  const absentFromFixture = new Set(['geosptstruct', 'geostruct', 'kstruct', 'whiteboardstruct']);
+  const absentFromFixture = new Set([
+    'geosptstruct',
+    'geostruct',
+    'kstruct',
+    'whiteboardstruct',
+    'mathstruct',
+  ]);
   for (const id of CATALOG_IDS) {
     const product = store.getSnapshot().products[id];
     if (absentFromFixture.has(id)) {

@@ -15,6 +15,7 @@ export const manualReview = {
     'ricardocorsini/geo-struct': '6fe17367ba9bf85d8ddccc42cbba23631ae58253',
     'ricardocorsini/k-struct': 'ddcb851bf2cbcc51bdb1b303f91174a74b53288d',
     'ricardocorsini/white-board-struct': 'e130e948869ffdf4a6b37150e85470c18c8ace83',
+    'ricardocorsini/math-struct': 'bccccea2fdc37d4b53b79fe5894333b87471a0d8',
     'ricardocorsini/openstruct-catalog': 'a527a902cb35299c334e01564e83e798cd64c048',
   },
 };

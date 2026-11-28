@@ -105,6 +105,17 @@ export const contributionPolicies: Record<PublicRepository, ContributionPolicy> 
     reviewedRef: 'e130e948869ffdf4a6b37150e85470c18c8ace83',
     reviewedAt: '2026-11-28',
   },
+  'ricardocorsini/math-struct': {
+    labels: ['good first issue', 'help wanted'],
+    guide: {
+      url: 'https://github.com/ricardocorsini/math-struct/blob/bccccea2fdc37d4b53b79fe5894333b87471a0d8/README.md#experimentar',
+      label: 'Como executar o projeto no README',
+    },
+    documentation:
+      'https://github.com/ricardocorsini/math-struct/blob/bccccea2fdc37d4b53b79fe5894333b87471a0d8/README.md',
+    reviewedRef: 'bccccea2fdc37d4b53b79fe5894333b87471a0d8',
+    reviewedAt: '2026-11-28',
+  },
   'ricardocorsini/openstruct-catalog': {
     labels: ['good first issue', 'help wanted'],
     guide: {

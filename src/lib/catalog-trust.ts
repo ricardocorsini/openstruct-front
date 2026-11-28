@@ -41,6 +41,12 @@ export const PRODUCT_POLICIES = {
     tagPrefix: 'whiteboardstruct-v',
     keyId: 'launcher-packages-v1',
   },
+  mathstruct: {
+    sourceRepo: 'ricardocorsini/math-struct',
+    releaseRepo: 'ricardocorsini/openstruct-catalog',
+    tagPrefix: 'mathstruct-v',
+    keyId: 'launcher-packages-v1',
+  },
   kstruct: {
     sourceRepo: 'ricardocorsini/k-struct',
     releaseRepo: 'ricardocorsini/openstruct-catalog',
