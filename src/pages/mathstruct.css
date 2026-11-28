@@ -1,0 +1,62 @@
+.product-intro.math-intro {
+  align-items: center;
+}
+.product-intro.math-intro > div {
+  display: block;
+}
+.math-intro h2 em {
+  color: #ab143b;
+  font-style: normal;
+}
+:root[data-theme='dark'] .math-intro h2 em {
+  color: #ff96b0;
+}
+.math-intro .button-primary {
+  background: #ab143b;
+  color: white;
+}
+.math-intro .button-primary:hover {
+  background: #85102e;
+}
+.math-portrait {
+  width: min(100%, 430px);
+  height: auto;
+  justify-self: center;
+  border-radius: 8px;
+}
+.math-example .section-heading p,
+.math-access p {
+  max-width: 62ch;
+  line-height: 1.7;
+}
+.math-example figure {
+  margin: 0;
+}
+.math-example figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.math-example figcaption {
+  margin: 10px 0 30px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.math-access {
+  border-top: 1px solid var(--line);
+}
+.math-intro p,
+.math-access p {
+  margin: 16px 0;
+}
+@media (max-width: 480px) {
+  .math-hero .product-identity {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .math-hero .product-identity h1 {
+    font-size: clamp(1.9rem, 9vw, 3rem);
+  }
+}
