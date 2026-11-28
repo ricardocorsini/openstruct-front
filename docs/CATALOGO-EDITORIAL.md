@@ -3,9 +3,9 @@
 `src/lib/apps.ts` reúne o registro editorial dos produtos apresentados no site. Seus dados foram revisados a partir dos
 repositórios **públicos**, tags e catálogo de distribuição indicados em cada entrada.
 O registro não contém conteúdo do repositório privado do Launcher.
-Em 28/11/2026, o registro reúne sete produtos atuais e duas propostas planejadas.
-O WhiteboardStruct tem código público e página própria. Sua apresentação aponta para
-o guia de execução enquanto a distribuição pelo Launcher está em preparação.
+Em 28/11/2026, o registro reúne oito produtos atuais e duas propostas planejadas.
+MathStruct e WhiteboardStruct têm código público e páginas próprias. As apresentações apontam para
+os respectivos guias de execução enquanto a distribuição pelo Launcher está em preparação.
 
 `src/lib/config.ts` guarda somente configuração do site e integrações opcionais de
 implantação. Os tipos, a validação e os rótulos derivados ficam em

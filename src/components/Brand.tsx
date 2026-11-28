@@ -58,7 +58,9 @@ export function AppGlyph({ kind, className = '' }: { kind: string; className?: s
       strokeLinejoin="round"
       aria-hidden="true"
     >
-      {kind === 'beam' ? (
+      {kind === 'sum' ? (
+        <path d="M91 28v-7H31l34 39-34 39h60v-7" />
+      ) : kind === 'beam' ? (
         <>
           <path d="M19 39h82v42H19zM19 50h82M19 70h82M27 81v12m66-12v12M14 93h26m40 0h26" />
           <path d="M41 23v13m19-13v13m19-13v13" />

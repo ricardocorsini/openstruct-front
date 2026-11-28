@@ -5,7 +5,7 @@ import { getAppPage, getAppStatus, validateAppRegistry } from '../src/lib/app-re
 
 const copy = () => structuredClone(apps);
 
-test('inclui WhiteboardStruct entre os produtos atuais e mantém somente duas propostas no horizonte', () => {
+test('inclui os editores entre os produtos atuais e mantém somente duas propostas no horizonte', () => {
   assert.doesNotThrow(() => validateAppRegistry(apps));
   assert.deepEqual(
     currentApps.map((app) => [app.name, app.route]),
@@ -17,6 +17,7 @@ test('inclui WhiteboardStruct entre os produtos atuais e mantém somente duas pr
       ['GeoStruct', '/apps/geostruct'],
       ['KStruct', '/apps/kstruct'],
       ['WhiteboardStruct', '/apps/whiteboardstruct'],
+      ['MathStruct', '/apps/mathstruct'],
     ],
   );
   const planned = apps.filter((app) => app.stage === 'planned');
@@ -24,7 +25,7 @@ test('inclui WhiteboardStruct entre os produtos atuais e mantém somente duas pr
     planned.map((app) => app.name),
     ['AnchorStruct', 'SlopeStruct'],
   );
-  assert.equal(apps.length, 9);
+  assert.equal(apps.length, 10);
   assert.deepEqual(
     planned.map((app) => app.number),
     ['07', '08'],
@@ -150,10 +151,12 @@ test('disponibilidade não promove a versão de código nem implica maturidade e
   const armadura = getCurrentApp('armadurastruct');
   assert.equal(armadura.code.version, armadura.distribution.version);
   assert.notEqual(armadura.code.ref, armadura.distribution.sourceCommit);
-  const quadro = getCurrentApp('whiteboardstruct');
-  assert.equal(quadro.distribution, undefined);
-  assert.equal(getAppStatus(quadro), 'Em desenvolvimento');
-  for (const app of currentApps.filter((item) => item.id !== quadro.id)) {
+  for (const id of ['whiteboardstruct', 'mathstruct']) {
+    const editor = getCurrentApp(id);
+    assert.equal(editor.distribution, undefined);
+    assert.equal(getAppStatus(editor), 'Em desenvolvimento');
+  }
+  for (const app of currentApps.filter((item) => item.distribution)) {
     assert.equal(getAppStatus(app), 'Disponível para desktop');
   }
   const unpublished = copy();

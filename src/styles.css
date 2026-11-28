@@ -648,6 +648,9 @@ body {
 .app-art.steel {
   background: var(--steel);
 }
+.app-art.carmine {
+  background: #b30038;
+}
 .app-art.raspberry {
   background: #b8134a;
 }

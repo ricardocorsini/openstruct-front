@@ -14,6 +14,9 @@ const kstructReleaseUrl =
 const kstructAssets =
   'https://github.com/ricardocorsini/openstruct-catalog/releases/download/kstruct-v0.3.0';
 
+const mathRepo = 'https://github.com/ricardocorsini/math-struct';
+const mathSource = '8d158aa506c15c3e6bcfdcda6b9a202147d685ba';
+const mathSourceUrl = `${mathRepo}/blob/${mathSource}`;
 const whiteboardRepo = 'https://github.com/ricardocorsini/white-board-struct';
 const whiteboardSource = 'f1056b1d64c29e496cda34c291ee76a5ddd77309';
 const whiteboardSourceUrl = `${whiteboardRepo}/blob/${whiteboardSource}`;
@@ -469,6 +472,32 @@ export const apps: AppEntry[] = [
       reviewedAt: '2026-11-28',
       sources: [
         { kind: 'description', url: `${whiteboardSourceUrl}/README.md`, ref: whiteboardSource },
+      ],
+    },
+  },
+  {
+    id: 'mathstruct',
+    name: 'MathStruct',
+    category: 'Matemática e cálculo',
+    description:
+      'Memórias de cálculo em folha livre com equações, unidades físicas, gráficos e impressão em A4.',
+    color: 'carmine',
+    symbol: 'sum',
+    number: '10',
+    route: '/apps/mathstruct',
+    previewAnchor: '#viga-biapoiada',
+    image: '/assets/mathstruct-pitagoras.webp',
+    imageAlt: 'Pitágoras em gravura ao lado do símbolo de somatório sobre fundo carmim',
+    stage: 'current',
+    maturity: 'development',
+    repository: { url: mathRepo, branch: 'master', visibility: 'public' },
+    documentation: { url: `${mathSourceUrl}/README.md`, ref: mathSource },
+    license: { spdx: 'MIT', url: `${mathSourceUrl}/LICENSE`, ref: mathSource },
+    code: { version: '0.1.0', url: `${mathSourceUrl}/package.json`, ref: mathSource },
+    editorial: {
+      reviewedAt: '2026-11-28',
+      sources: [
+        { kind: 'description', url: `${mathSourceUrl}/README.md`, ref: mathSource },
       ],
     },
   },
