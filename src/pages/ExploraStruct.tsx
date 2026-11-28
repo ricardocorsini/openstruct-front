@@ -27,11 +27,15 @@ export function ExploraStruct() {
             </h2>
             <p>
               Atravesse a estrutura em terceira pessoa, salte entre lajes e pilote um drone para ver
-              a obra de cima. Comece na Estação Maré ou abra um arquivo IFC ou GLB seu.
+              a obra de cima. Comece na Estação Maré ou abra um arquivo IFC ou GLB seu. Para jogar,
+              use teclado e mouse ou controle em um navegador com WebGL 2.
             </p>
             <div className="button-row">
-              <a className="button button-primary" href={app.documentation.url}>
-                Como jogar no computador <ArrowUpRight size={16} />
+              <a
+                className="button button-primary"
+                href="https://explorastruct-openstruct.vercel.app/"
+              >
+                Jogar no navegador <ArrowUpRight size={16} />
               </a>
               <a className="button button-outline" href={app.previewAnchor}>
                 Conhecer a Estação Maré <ArrowDown size={16} />
@@ -85,6 +89,9 @@ export function ExploraStruct() {
               Em <strong>Abrir modelo</strong>, escolha um IFC ou GLB. Confira a unidade e as
               dimensões em metros antes de entrar. O arquivo é processado no seu computador.
             </p>
+            <a className="text-link" href={app.documentation.url}>
+              Controles e instalação no computador <ArrowUpRight size={15} />
+            </a>
           </article>
           <article>
             <h3>Assuma o drone</h3>
