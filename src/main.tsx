@@ -35,6 +35,9 @@ const StructBot = React.lazy(() =>
 const GeoSPT = React.lazy(() =>
   import('./pages/GeoSPT').then((module) => ({ default: module.GeoSPT })),
 );
+const ExploraStruct = React.lazy(() =>
+  import('./pages/ExploraStruct').then((module) => ({ default: module.ExploraStruct })),
+);
 const GeoStruct = React.lazy(() =>
   import('./pages/GeoStruct').then((module) => ({ default: module.GeoStruct })),
 );
@@ -88,6 +91,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
               <Route path={getCurrentApp('geosptstruct').route} element={<GeoSPT />} />
               <Route path={getCurrentApp('geostruct').route} element={<GeoStruct />} />
               <Route path={getCurrentApp('kstruct').route} element={<KStruct />} />
+              <Route path={getCurrentApp('explorastruct').route} element={<ExploraStruct />} />
               <Route path={getCurrentApp('mathstruct').route} element={<MathStruct />} />
               <Route path={getCurrentApp('whiteboardstruct').route} element={<WhiteboardStruct />} />
               <Route path={getPlannedApp('anchorstruct').page.route} element={<Anchor />} />

@@ -14,6 +14,9 @@ const kstructReleaseUrl =
 const kstructAssets =
   'https://github.com/ricardocorsini/openstruct-catalog/releases/download/kstruct-v0.3.0';
 
+const exploraRepo = 'https://github.com/ricardocorsini/explora-struct';
+const exploraSource = '43a3da66389928ff83542643580204df427e40aa';
+const exploraSourceUrl = `${exploraRepo}/blob/${exploraSource}`;
 const mathRepo = 'https://github.com/ricardocorsini/math-struct';
 const mathSource = '8d158aa506c15c3e6bcfdcda6b9a202147d685ba';
 const mathSourceUrl = `${mathRepo}/blob/${mathSource}`;
@@ -499,6 +502,29 @@ export const apps: AppEntry[] = [
       sources: [
         { kind: 'description', url: `${mathSourceUrl}/README.md`, ref: mathSource },
       ],
+    },
+  },
+  {
+    id: 'explorastruct',
+    name: 'ExploraStruct',
+    category: 'Jogos de engenharia',
+    description: 'Jogo 3D para percorrer estruturas de concreto em IFC ou GLB, ativar relés e pilotar um drone.',
+    color: 'lime',
+    symbol: 'frame',
+    number: '11',
+    route: '/apps/explorastruct',
+    previewAnchor: '#estacao-mare',
+    image: '/assets/explorastruct-lina-bo-bardi.webp',
+    imageAlt: 'Gravura de Lina Bo Bardi junto ao vão livre do MASP sobre fundo verde-lima',
+    stage: 'current',
+    maturity: 'development',
+    repository: { url: exploraRepo, branch: 'master', visibility: 'public' },
+    documentation: { url: `${exploraSourceUrl}/README.md`, ref: exploraSource },
+    license: { spdx: null, url: `${exploraSourceUrl}/README.md`, ref: exploraSource },
+    code: { version: '0.3.0', url: `${exploraSourceUrl}/package.json`, ref: exploraSource },
+    editorial: {
+      reviewedAt: '2026-11-28',
+      sources: [{ kind: 'description', url: `${exploraSourceUrl}/README.md`, ref: exploraSource }],
     },
   },
   {
