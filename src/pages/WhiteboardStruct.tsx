@@ -1,5 +1,8 @@
 import { ArrowDown, ArrowLeft, ArrowUpRight, ClipboardPaste, GitFork, Pencil } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ProductAvailability } from '../components/CatalogAvailability';
+import { ProductInstallation } from '../components/ProductInstallation';
+import { useProductAvailability } from '../components/CatalogProvider';
 import { AppStatus } from '../components/AppStatus';
 import { getCurrentApp } from '../lib/apps';
 import './whiteboardstruct.css';
@@ -7,6 +10,7 @@ import './whiteboardstruct.css';
 const app = getCurrentApp('whiteboardstruct');
 
 export function WhiteboardStruct() {
+  const availability = useProductAvailability(app.id);
   return (
     <>
       <section className="product-hero container whiteboard-hero">
@@ -34,8 +38,8 @@ export function WhiteboardStruct() {
               <a className="button button-primary" href={app.previewAnchor}>
                 Ver o quadro em uso <ArrowDown size={16} />
               </a>
-              <a className="button button-outline" href={`${app.documentation.url}#executar`}>
-                Executar no computador <ArrowUpRight size={16} />
+              <a className="button button-outline" href="#instalar">
+                Opções de instalação <ArrowDown size={16} />
               </a>
             </div>
           </div>
@@ -49,6 +53,9 @@ export function WhiteboardStruct() {
           />
         </div>
       </section>
+      <div className="container">
+        <ProductAvailability app={app} />
+      </div>
       <section
         className="section container whiteboard-example"
         id="roteiro-de-aula"
@@ -123,12 +130,9 @@ export function WhiteboardStruct() {
               Como funciona o arquivo .wbs <ArrowUpRight size={16} />
             </a>
           </div>
-          <div className="access-secondary">
-            <h3>Experimente a versão {app.code.version}</h3>
-            <p>
-              A versão de desenvolvimento está disponível pelo código-fonte. O guia explica como
-              abrir o editor no navegador e compilar o aplicativo para Windows ou Linux.
-            </p>
+          <div className="access-secondary" id="instalar">
+            <h3>Instale o WhiteboardStruct</h3>
+            {availability?.release && <ProductInstallation app={app} />}
             <a className="text-link" href={app.repository.url}>
               WhiteboardStruct no GitHub <ArrowUpRight size={16} />
             </a>

@@ -94,6 +94,17 @@ export const contributionPolicies: Record<PublicRepository, ContributionPolicy> 
     reviewedRef: 'ddcb851bf2cbcc51bdb1b303f91174a74b53288d',
     reviewedAt: '2026-11-23',
   },
+  'ricardocorsini/white-board-struct': {
+    labels: ['good first issue', 'help wanted'],
+    guide: {
+      url: 'https://github.com/ricardocorsini/white-board-struct/blob/e130e948869ffdf4a6b37150e85470c18c8ace83/README.md#executar',
+      label: 'Como executar o projeto no README',
+    },
+    documentation:
+      'https://github.com/ricardocorsini/white-board-struct/blob/e130e948869ffdf4a6b37150e85470c18c8ace83/README.md',
+    reviewedRef: 'e130e948869ffdf4a6b37150e85470c18c8ace83',
+    reviewedAt: '2026-11-28',
+  },
   'ricardocorsini/openstruct-catalog': {
     labels: ['good first issue', 'help wanted'],
     guide: {

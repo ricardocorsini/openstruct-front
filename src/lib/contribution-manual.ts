@@ -14,6 +14,7 @@ export const manualReview = {
     'ricardocorsini/armadura-struct': '8e7dcd726a37ba801c5a1d5fbe89342ebcb67ad5',
     'ricardocorsini/geo-struct': '6fe17367ba9bf85d8ddccc42cbba23631ae58253',
     'ricardocorsini/k-struct': 'ddcb851bf2cbcc51bdb1b303f91174a74b53288d',
+    'ricardocorsini/white-board-struct': 'e130e948869ffdf4a6b37150e85470c18c8ace83',
     'ricardocorsini/openstruct-catalog': 'a527a902cb35299c334e01564e83e798cd64c048',
   },
 };

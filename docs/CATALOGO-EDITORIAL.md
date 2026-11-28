@@ -4,8 +4,8 @@
 repositórios **públicos**, tags e catálogo de distribuição indicados em cada entrada.
 O registro não contém conteúdo do repositório privado do Launcher.
 Em 28/11/2026, o registro reúne oito produtos atuais e duas propostas planejadas.
-MathStruct e WhiteboardStruct têm código público e páginas próprias. As apresentações apontam para
-os respectivos guias de execução enquanto a distribuição pelo Launcher está em preparação.
+WhiteboardStruct 0.1.0 oferece instalação pelo Launcher e pacotes avulsos para Windows e Linux x86_64.
+A página do MathStruct aponta para o guia de execução pelo código-fonte.
 
 `src/lib/config.ts` guarda somente configuração do site e integrações opcionais de
 implantação. Os tipos, a validação e os rótulos derivados ficam em

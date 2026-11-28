@@ -15,6 +15,7 @@ export const GITHUB_REPOSITORIES = [
   'itanervale/GEOSPT-STRUCT',
   'ricardocorsini/geo-struct',
   'ricardocorsini/k-struct',
+  'ricardocorsini/white-board-struct',
   'ricardocorsini/openstruct-catalog',
 ] as const;
 export type PublicRepository = (typeof GITHUB_REPOSITORIES)[number];
@@ -22,6 +23,7 @@ const REPOSITORIES_ADDED_AFTER_INITIAL_SNAPSHOT = new Set<PublicRepository>([
   'itanervale/GEOSPT-STRUCT',
   'ricardocorsini/geo-struct',
   'ricardocorsini/k-struct',
+  'ricardocorsini/white-board-struct',
 ]);
 export const ACTIVITY_KINDS = ['issues', 'pulls', 'milestones', 'contributors'] as const;
 export type ActivityKind = (typeof ACTIVITY_KINDS)[number];
