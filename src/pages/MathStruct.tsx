@@ -1,5 +1,7 @@
 import { ArrowDown, ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ProductInstallation } from '../components/ProductInstallation';
+import { useProductAvailability } from '../components/CatalogProvider';
 import { AppStatus } from '../components/AppStatus';
 import { getCurrentApp } from '../lib/apps';
 import './mathstruct.css';
@@ -7,6 +9,7 @@ import './mathstruct.css';
 const app = getCurrentApp('mathstruct');
 
 export function MathStruct() {
+  const product = useProductAvailability(app.id);
   return (
     <>
       <section className="product-hero container math-hero">
@@ -120,11 +123,15 @@ export function MathStruct() {
             </a>
           </div>
           <div className="access-secondary">
-            <h3>Versão de desenvolvimento {app.code.version}</h3>
-            <p>
-              O código-fonte e as instruções para executar no navegador ou compilar para Windows e
-              Linux estão no GitHub. A distribuição pelo Launcher está em preparação.
-            </p>
+            <h3>MathStruct no computador</h3>
+            {product?.status === 'ready' && product.release ? (
+              <ProductInstallation app={app} />
+            ) : (
+              <p>
+                Consulte o <a href={app.documentation.url + '#experimentar'}>guia de execução</a>{' '}
+                para abrir o editor localmente ou compilar o aplicativo para Windows e Linux.
+              </p>
+            )}
             <a className="text-link" href={app.repository.url}>
               MathStruct no GitHub <ArrowUpRight size={16} />
             </a>

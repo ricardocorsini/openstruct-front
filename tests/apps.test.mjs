@@ -160,8 +160,8 @@ test('disponibilidade não promove a versão de código nem implica maturidade e
     'windows',
   ]);
   const math = getCurrentApp('mathstruct');
-  assert.equal(math.distribution, undefined);
-  assert.equal(getAppStatus(math), 'Em desenvolvimento');
+  assert.equal(math.distribution.version, '0.1.0');
+  assert.equal(getAppStatus(math), 'Disponível para desktop');
   for (const app of currentApps.filter((item) => item.distribution)) {
     assert.equal(getAppStatus(app), 'Disponível para desktop');
   }

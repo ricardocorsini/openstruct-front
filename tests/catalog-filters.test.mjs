@@ -55,18 +55,21 @@ test('planejamento só aparece por opção explícita e nunca ganha plataforma d
     ['anchorstruct', 'slopestruct'],
   );
   assert.equal(select({ future: true, availability: 'planned', platform: 'windows' }).length, 0);
-  assert.equal(select({ future: true, availability: 'available' }).length, 7);
+  assert.equal(select({ future: true, availability: 'available' }).length, 8);
   assert.deepEqual(
     select({ q: 'quadro branco', availability: 'available' }).map((a) => a.id),
     ['whiteboardstruct'],
   );
   assert.deepEqual(select({ q: 'quadro branco', availability: 'unconfirmed' }), []);
   assert.deepEqual(
-    select({ q: 'MathStruct', availability: 'unconfirmed' }).map((app) => app.id),
+    select({ q: 'MathStruct', availability: 'available' }).map((app) => app.id),
     ['mathstruct'],
   );
-  assert.deepEqual(select({ q: 'MathStruct', availability: 'available' }), []);
-  assert.deepEqual(select({ category: 'Jogos de engenharia', q: 'IFC' }).map((app) => app.id), ['explorastruct']);
+  assert.deepEqual(select({ q: 'MathStruct', availability: 'unconfirmed' }), []);
+  assert.deepEqual(
+    select({ category: 'Jogos de engenharia', q: 'IFC' }).map((app) => app.id),
+    ['explorastruct'],
+  );
   assert.deepEqual(select({ q: 'ExploraStruct', availability: 'available' }), []);
 });
 test('as duas propostas aparecem com o horizonte futuro e sem instalação', () => {
@@ -99,7 +102,7 @@ test('falha sem pacote não infere instalação dos metadados editoriais; dado v
   const stale = Object.fromEntries(
     Object.entries(products).map(([id, p]) => [id, { ...p, stale: true }]),
   );
-  assert.equal(select({ availability: 'available' }, stale).length, 7);
+  assert.equal(select({ availability: 'available' }, stale).length, 8);
 });
 test('ordem estável coloca pacote confirmado primeiro e preserva ordem dentro dos grupos', () => {
   const p = { armadurastruct: products.armadurastruct };

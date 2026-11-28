@@ -18,7 +18,7 @@ const exploraRepo = 'https://github.com/ricardocorsini/explora-struct';
 const exploraSource = '43a3da66389928ff83542643580204df427e40aa';
 const exploraSourceUrl = `${exploraRepo}/blob/${exploraSource}`;
 const mathRepo = 'https://github.com/ricardocorsini/math-struct';
-const mathSource = '8d158aa506c15c3e6bcfdcda6b9a202147d685ba';
+const mathSource = 'bccccea2fdc37d4b53b79fe5894333b87471a0d8';
 const mathSourceUrl = `${mathRepo}/blob/${mathSource}`;
 const whiteboardRepo = 'https://github.com/ricardocorsini/white-board-struct';
 const whiteboardSource = 'e130e948869ffdf4a6b37150e85470c18c8ace83';
@@ -525,10 +525,38 @@ export const apps: AppEntry[] = [
     documentation: { url: `${mathSourceUrl}/README.md`, ref: mathSource },
     license: { spdx: 'MIT', url: `${mathSourceUrl}/LICENSE`, ref: mathSource },
     code: { version: '0.1.0', url: `${mathSourceUrl}/package.json`, ref: mathSource },
+    distribution: {
+      version: '0.1.0',
+      sourceTag: 'v0.1.0',
+      sourceCommit: mathSource,
+      channel: 'stable',
+      publishedAt: '2026-11-28T18:38:45Z',
+      releaseUrl:
+        'https://github.com/ricardocorsini/openstruct-catalog/releases/tag/mathstruct-v0.1.0',
+      platforms: [
+        {
+          os: 'linux',
+          arch: 'x86_64',
+          format: 'AppImage',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/mathstruct-v0.1.0/mathstruct-0.1.0-linux-x86_64.AppImage',
+        },
+        {
+          os: 'windows',
+          arch: 'x86_64',
+          format: 'exe',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/mathstruct-v0.1.0/mathstruct-0.1.0-windows-x86_64.exe',
+        },
+      ],
+    },
     editorial: {
       reviewedAt: '2026-11-28',
       sources: [
         { kind: 'description', url: `${mathSourceUrl}/README.md`, ref: mathSource },
+        {
+          kind: 'distribution',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/blob/56e93c46fe725a25b0d05112d0a2bbb0f56ac3e8/catalog.signed.json',
+          ref: '56e93c46fe725a25b0d05112d0a2bbb0f56ac3e8',
+        },
       ],
     },
   },
