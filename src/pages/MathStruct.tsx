@@ -30,11 +30,11 @@ export function MathStruct() {
               alterar um dado de entrada, a folha recalcula os resultados que dependem dele.
             </p>
             <div className="button-row">
-              <a className="button button-primary" href={app.previewAnchor}>
-                Ver a viga em cálculo <ArrowDown size={16} />
+              <a className="button button-primary" href="https://mathstruct-openstruct.vercel.app/">
+                Abrir MathStruct no navegador <ArrowUpRight size={16} />
               </a>
-              <a className="button button-outline" href={app.documentation.url + '#experimentar'}>
-                Executar no computador <ArrowUpRight size={16} />
+              <a className="button button-outline" href={app.previewAnchor}>
+                Ver a viga em cálculo <ArrowDown size={16} />
               </a>
             </div>
           </div>
