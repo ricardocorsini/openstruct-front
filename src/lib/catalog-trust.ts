@@ -44,6 +44,9 @@ export const PRODUCT_POLICIES = {
 } as const;
 
 export type CatalogProductId = keyof typeof PRODUCT_POLICIES;
+export function isCatalogProduct(id: string): id is CatalogProductId {
+  return Object.hasOwn(PRODUCT_POLICIES, id);
+}
 export const CATALOG_IDS = Object.keys(PRODUCT_POLICIES) as CatalogProductId[];
 export type CatalogTrust = {
   catalogKeyId: string;

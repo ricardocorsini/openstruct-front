@@ -8,7 +8,9 @@ import { SNAPSHOT_STALE_MS } from './github-snapshot.ts';
 import type { LauncherRelease } from './launcher.ts';
 
 export const releaseProducts = [
-  ...currentApps.map((app) => ({ id: app.id as ReleaseProductId, name: app.name })),
+  ...currentApps
+    .filter((app) => Object.hasOwn(RELEASE_PRODUCTS, app.id))
+    .map((app) => ({ id: app.id as ReleaseProductId, name: app.name })),
   { id: 'launcher' as const, name: 'Struct Launcher' },
 ];
 export const RELEASE_PAGE_SIZE = 8;

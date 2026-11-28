@@ -1,0 +1,74 @@
+.whiteboard-hero {
+  --whiteboard-accent: #ac164a;
+}
+:root[data-theme='dark'] .whiteboard-hero {
+  --whiteboard-accent: #ff9ab9;
+}
+.product-intro.whiteboard-intro {
+  align-items: center;
+}
+.product-intro.whiteboard-intro > div {
+  display: block;
+}
+.whiteboard-intro h2 em {
+  color: var(--whiteboard-accent);
+  font-style: normal;
+}
+.whiteboard-intro p {
+  margin: 20px 0;
+}
+.whiteboard-intro .button-primary {
+  background: #ac164a;
+  color: white;
+}
+.whiteboard-intro .button-primary:hover {
+  background: #851138;
+}
+.whiteboard-portrait {
+  display: block;
+  width: min(100%, 430px);
+  height: auto;
+  justify-self: center;
+  border-radius: 8px;
+}
+.whiteboard-example .section-heading p,
+.whiteboard-files p {
+  max-width: 62ch;
+  line-height: 1.7;
+}
+.whiteboard-capture {
+  margin: 0;
+}
+.whiteboard-capture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.whiteboard-capture figcaption {
+  margin: 10px 0 30px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.whiteboard-features article > svg {
+  color: var(--muted);
+  width: 22px;
+  margin-bottom: 12px;
+}
+.whiteboard-files {
+  border-top: 1px solid var(--line);
+}
+.whiteboard-files p {
+  margin: 15px 0;
+}
+@media (max-width: 480px) {
+  .whiteboard-hero .product-identity {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .whiteboard-hero .product-identity h1 {
+    font-size: clamp(1.9rem, 9vw, 3rem);
+  }
+}
