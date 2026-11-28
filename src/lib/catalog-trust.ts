@@ -1,4 +1,4 @@
-/** Public roots reviewed against openstruct-catalog@98c6d39259e4cd04d9d2af4df5ee0113a482b31b.
+/** Public roots reviewed against openstruct-catalog@48bb44c784a18f904418102ce8fd6a0a23efb17e.
  * Source: distribution.json and catalog/trust.json. Never load trust from the remote envelope.
  */
 export const CATALOG_URL =
@@ -33,6 +33,12 @@ export const PRODUCT_POLICIES = {
     sourceRepo: 'ricardocorsini/geo-struct',
     releaseRepo: 'ricardocorsini/openstruct-catalog',
     tagPrefix: 'geostruct-v',
+    keyId: 'launcher-packages-v1',
+  },
+  whiteboardstruct: {
+    sourceRepo: 'ricardocorsini/white-board-struct',
+    releaseRepo: 'ricardocorsini/openstruct-catalog',
+    tagPrefix: 'whiteboardstruct-v',
     keyId: 'launcher-packages-v1',
   },
   kstruct: {

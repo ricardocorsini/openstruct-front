@@ -21,7 +21,7 @@ const mathRepo = 'https://github.com/ricardocorsini/math-struct';
 const mathSource = '8d158aa506c15c3e6bcfdcda6b9a202147d685ba';
 const mathSourceUrl = `${mathRepo}/blob/${mathSource}`;
 const whiteboardRepo = 'https://github.com/ricardocorsini/white-board-struct';
-const whiteboardSource = 'f1056b1d64c29e496cda34c291ee76a5ddd77309';
+const whiteboardSource = 'e130e948869ffdf4a6b37150e85470c18c8ace83';
 const whiteboardSourceUrl = `${whiteboardRepo}/blob/${whiteboardSource}`;
 
 /** Reviewed public evidence, not a live feed. See docs/CATALOGO-EDITORIAL.md. */
@@ -471,9 +471,37 @@ export const apps: AppEntry[] = [
     documentation: { url: `${whiteboardSourceUrl}/README.md`, ref: whiteboardSource },
     license: { spdx: 'MIT', url: `${whiteboardSourceUrl}/LICENSE`, ref: whiteboardSource },
     code: { version: '0.1.0', url: `${whiteboardSourceUrl}/package.json`, ref: whiteboardSource },
+    distribution: {
+      version: '0.1.0',
+      sourceTag: 'v0.1.0',
+      sourceCommit: whiteboardSource,
+      channel: 'stable',
+      publishedAt: '2026-11-28T18:30:04Z',
+      releaseUrl:
+        'https://github.com/ricardocorsini/openstruct-catalog/releases/tag/whiteboardstruct-v0.1.0',
+      platforms: [
+        {
+          os: 'windows',
+          arch: 'x86_64',
+          format: 'exe',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/whiteboardstruct-v0.1.0/whiteboardstruct-0.1.0-windows-x86_64.exe',
+        },
+        {
+          os: 'linux',
+          arch: 'x86_64',
+          format: 'AppImage',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/whiteboardstruct-v0.1.0/whiteboardstruct-0.1.0-linux-x86_64.AppImage',
+        },
+      ],
+    },
     editorial: {
       reviewedAt: '2026-11-28',
       sources: [
+        {
+          kind: 'distribution',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/blob/089973caebdab52b932b5e96d500ac91675fe93d/catalog.signed.json',
+          ref: '089973caebdab52b932b5e96d500ac91675fe93d',
+        },
         { kind: 'description', url: `${whiteboardSourceUrl}/README.md`, ref: whiteboardSource },
       ],
     },

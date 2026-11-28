@@ -152,11 +152,16 @@ test('disponibilidade não promove a versão de código nem implica maturidade e
   const armadura = getCurrentApp('armadurastruct');
   assert.equal(armadura.code.version, armadura.distribution.version);
   assert.notEqual(armadura.code.ref, armadura.distribution.sourceCommit);
-  for (const id of ['whiteboardstruct', 'mathstruct']) {
-    const editor = getCurrentApp(id);
-    assert.equal(editor.distribution, undefined);
-    assert.equal(getAppStatus(editor), 'Em desenvolvimento');
-  }
+  const whiteboard = getCurrentApp('whiteboardstruct');
+  assert.equal(whiteboard.distribution.version, '0.1.0');
+  assert.equal(whiteboard.distribution.sourceCommit, whiteboard.documentation.ref);
+  assert.deepEqual(whiteboard.distribution.platforms.map((asset) => asset.os).sort(), [
+    'linux',
+    'windows',
+  ]);
+  const math = getCurrentApp('mathstruct');
+  assert.equal(math.distribution, undefined);
+  assert.equal(getAppStatus(math), 'Em desenvolvimento');
   for (const app of currentApps.filter((item) => item.distribution)) {
     assert.equal(getAppStatus(app), 'Disponível para desktop');
   }

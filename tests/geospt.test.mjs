@@ -73,6 +73,7 @@ test('snapshots anteriores preservam fontes conhecidas e acrescentam apps sem in
     'itanervale/GEOSPT-STRUCT',
     'ricardocorsini/geo-struct',
     'ricardocorsini/k-struct',
+    'ricardocorsini/white-board-struct',
   ];
   old.repositories = old.repositories.filter((repo) => !added.includes(repo.repository));
   const migrated = validateGithubSnapshot(old);
