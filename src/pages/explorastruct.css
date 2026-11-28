@@ -1,0 +1,61 @@
+.product-intro.explora-intro {
+  align-items: center;
+}
+.product-intro.explora-intro > div {
+  display: block;
+}
+.explora-intro h2 em {
+  color: #47670a;
+  font-style: normal;
+}
+:root[data-theme='dark'] .explora-intro h2 em {
+  color: #a7e23b;
+}
+.explora-intro .button-primary {
+  background: #9bd92c;
+  color: #182306;
+}
+.explora-intro .button-primary:hover {
+  background: #b3ed4d;
+  color: #182306;
+}
+.explora-intro p {
+  margin: 16px 0;
+}
+.explora-portrait {
+  width: min(100%, 430px);
+  height: auto;
+  justify-self: center;
+  border-radius: 8px;
+}
+.explora-game .section-heading p {
+  max-width: 64ch;
+  line-height: 1.7;
+}
+.explora-game figure {
+  margin: 0;
+}
+.explora-game figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.explora-game figcaption {
+  margin: 10px 0 30px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.explora-game article .text-link {
+  margin-top: 12px;
+}
+@media (max-width: 480px) {
+  .explora-hero .product-identity {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .explora-hero .product-identity h1 {
+    font-size: clamp(1.9rem, 9vw, 3rem);
+  }
+}
