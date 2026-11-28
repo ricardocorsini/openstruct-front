@@ -48,14 +48,19 @@ test('busca sem acentos combina categoria e plataforma oficial', () => {
   assert.deepEqual(select({ q: 'armadura', category: 'Fundações' }), []);
 });
 test('planejamento só aparece por opção explícita e nunca ganha plataforma de um pacote alheio', () => {
-  assert.equal(select().length, 6);
-  assert.equal(select({ future: true }).length, 8);
+  assert.equal(select().length, 7);
+  assert.equal(select({ future: true }).length, 9);
   assert.deepEqual(
     select({ future: true, availability: 'planned' }).map((app) => app.id),
     ['anchorstruct', 'slopestruct'],
   );
   assert.equal(select({ future: true, availability: 'planned', platform: 'windows' }).length, 0);
   assert.equal(select({ future: true, availability: 'available' }).length, 6);
+  assert.deepEqual(
+    select({ q: 'quadro branco', availability: 'unconfirmed' }).map((a) => a.id),
+    ['whiteboardstruct'],
+  );
+  assert.deepEqual(select({ q: 'quadro branco', availability: 'available' }), []);
 });
 test('as duas propostas aparecem com o horizonte futuro e sem instalação', () => {
   for (const [id, query, category] of [
@@ -83,7 +88,7 @@ test('as duas propostas aparecem com o horizonte futuro e sem instalação', () 
 test('falha sem pacote não infere instalação dos metadados editoriais; dado validado antigo continua filtrável', () => {
   assert.equal(select({ availability: 'available' }, {}).length, 0);
   assert.equal(select({ platform: 'windows' }, {}).length, 0);
-  assert.equal(select({ availability: 'unconfirmed' }, {}).length, 6);
+  assert.equal(select({ availability: 'unconfirmed' }, {}).length, 7);
   const stale = Object.fromEntries(
     Object.entries(products).map(([id, p]) => [id, { ...p, stale: true }]),
   );
@@ -100,6 +105,7 @@ test('ordem estável coloca pacote confirmado primeiro e preserva ordem dentro d
       'geosptstruct',
       'geostruct',
       'kstruct',
+      'whiteboardstruct',
       ...apps.filter((a) => a.stage === 'planned').map((a) => a.id),
     ],
   );

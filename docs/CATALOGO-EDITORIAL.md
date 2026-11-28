@@ -3,9 +3,9 @@
 `src/lib/apps.ts` reúne o registro editorial dos produtos apresentados no site. Seus dados foram revisados a partir dos
 repositórios **públicos**, tags e catálogo de distribuição indicados em cada entrada.
 O registro não contém conteúdo do repositório privado do Launcher.
-Em 12/11/2026, foram incluídas as propostas AnchorStruct e SlopeStruct. Com a
-inclusão do GeoStruct em 18/11/2026, o catálogo contém cinco produtos atuais e
-duas propostas planejadas.
+Em 28/11/2026, o registro reúne sete produtos atuais e duas propostas planejadas.
+O WhiteboardStruct tem código público e página própria. Sua apresentação aponta para
+o guia de execução enquanto a distribuição pelo Launcher está em preparação.
 
 `src/lib/config.ts` guarda somente configuração do site e integrações opcionais de
 implantação. Os tipos, a validação e os rótulos derivados ficam em

@@ -14,6 +14,10 @@ const kstructReleaseUrl =
 const kstructAssets =
   'https://github.com/ricardocorsini/openstruct-catalog/releases/download/kstruct-v0.3.0';
 
+const whiteboardRepo = 'https://github.com/ricardocorsini/white-board-struct';
+const whiteboardSource = 'f1056b1d64c29e496cda34c291ee76a5ddd77309';
+const whiteboardSourceUrl = `${whiteboardRepo}/blob/${whiteboardSource}`;
+
 /** Reviewed public evidence, not a live feed. See docs/CATALOGO-EDITORIAL.md. */
 export const apps: AppEntry[] = [
   {
@@ -439,6 +443,32 @@ export const apps: AppEntry[] = [
           url: 'https://github.com/ricardocorsini/openstruct-catalog/blob/57c6c521ba62e410878432888ad935eb7b57788e/catalog.signed.json',
           ref: '57c6c521ba62e410878432888ad935eb7b57788e',
         },
+      ],
+    },
+  },
+  {
+    id: 'whiteboardstruct',
+    name: 'WhiteboardStruct',
+    category: 'Educação e apresentação',
+    description:
+      'Quadro branco infinito para aulas e apresentações, com desenho à mão livre, imagens e fluxogramas.',
+    color: 'raspberry',
+    symbol: 'whiteboard',
+    number: '09',
+    route: '/apps/whiteboardstruct',
+    previewAnchor: '#roteiro-de-aula',
+    image: '/assets/whiteboardstruct-socrates.webp',
+    imageAlt: 'Sócrates diante de um quadro em branco com moldura grega, sobre fundo framboesa',
+    stage: 'current',
+    maturity: 'development',
+    repository: { url: whiteboardRepo, branch: 'master', visibility: 'public' },
+    documentation: { url: `${whiteboardSourceUrl}/README.md`, ref: whiteboardSource },
+    license: { spdx: 'MIT', url: `${whiteboardSourceUrl}/LICENSE`, ref: whiteboardSource },
+    code: { version: '0.1.0', url: `${whiteboardSourceUrl}/package.json`, ref: whiteboardSource },
+    editorial: {
+      reviewedAt: '2026-11-28',
+      sources: [
+        { kind: 'description', url: `${whiteboardSourceUrl}/README.md`, ref: whiteboardSource },
       ],
     },
   },

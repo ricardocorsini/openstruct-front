@@ -5,7 +5,7 @@ import { getAppPage, getAppStatus, validateAppRegistry } from '../src/lib/app-re
 
 const copy = () => structuredClone(apps);
 
-test('inclui KStruct entre os produtos atuais e mantém somente duas propostas no horizonte', () => {
+test('inclui WhiteboardStruct entre os produtos atuais e mantém somente duas propostas no horizonte', () => {
   assert.doesNotThrow(() => validateAppRegistry(apps));
   assert.deepEqual(
     currentApps.map((app) => [app.name, app.route]),
@@ -16,6 +16,7 @@ test('inclui KStruct entre os produtos atuais e mantém somente duas propostas n
       ['GeoSPT', '/apps/geosptstruct'],
       ['GeoStruct', '/apps/geostruct'],
       ['KStruct', '/apps/kstruct'],
+      ['WhiteboardStruct', '/apps/whiteboardstruct'],
     ],
   );
   const planned = apps.filter((app) => app.stage === 'planned');
@@ -23,7 +24,7 @@ test('inclui KStruct entre os produtos atuais e mantém somente duas propostas n
     planned.map((app) => app.name),
     ['AnchorStruct', 'SlopeStruct'],
   );
-  assert.equal(apps.length, 8);
+  assert.equal(apps.length, 9);
   assert.deepEqual(
     planned.map((app) => app.number),
     ['07', '08'],
@@ -149,7 +150,12 @@ test('disponibilidade não promove a versão de código nem implica maturidade e
   const armadura = getCurrentApp('armadurastruct');
   assert.equal(armadura.code.version, armadura.distribution.version);
   assert.notEqual(armadura.code.ref, armadura.distribution.sourceCommit);
-  for (const app of currentApps) assert.equal(getAppStatus(app), 'Disponível para desktop');
+  const quadro = getCurrentApp('whiteboardstruct');
+  assert.equal(quadro.distribution, undefined);
+  assert.equal(getAppStatus(quadro), 'Em desenvolvimento');
+  for (const app of currentApps.filter((item) => item.id !== quadro.id)) {
+    assert.equal(getAppStatus(app), 'Disponível para desktop');
+  }
   const unpublished = copy();
   delete unpublished[0].distribution;
   assert.doesNotThrow(() => validateAppRegistry(unpublished));

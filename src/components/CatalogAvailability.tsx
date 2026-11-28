@@ -2,6 +2,7 @@ import { ArrowUpRight, RefreshCw } from 'lucide-react';
 import type { CurrentApp } from '../lib/app-registry';
 import { CATALOG_MAX_ATTEMPTS, availabilityLabel } from '../lib/catalog-store';
 import { useProductAvailability, usePublicCatalog } from './CatalogProvider';
+import { isCatalogProduct } from '../lib/catalog-trust';
 import { productReleasesUrl } from '../lib/installation';
 
 const formatDate = (value: string) =>
@@ -52,6 +53,8 @@ export function CatalogSyncStatus() {
 export function ProductCatalogMeta({ app }: { app: CurrentApp }) {
   const product = useProductAvailability(app.id);
   const { loading } = usePublicCatalog();
+  if (!isCatalogProduct(app.id))
+    return <p className="catalog-product-meta">Disponível pelo código-fonte.</p>;
   return (
     <p className="catalog-product-meta">
       {product?.release && <>Versão para instalar: {product.release.version} · </>}

@@ -8,6 +8,7 @@ import {
   Package,
   RefreshCw,
 } from 'lucide-react';
+import { isCatalogProduct } from '../lib/catalog-trust';
 import { Mark } from '../components/Brand';
 import { LauncherDownloads } from '../components/LauncherDownloads';
 import { currentApps, getCurrentApp } from '../lib/apps';
@@ -72,18 +73,20 @@ export function Launcher() {
               <span className="blue-text">Novas possibilidades.</span>
             </h2>
             <div className="launcher-preview-apps">
-              {currentApps.map((app) => (
-                <div className="launcher-preview-app" key={app.id}>
-                  <img src={app.image} alt="" width="68" height="68" />
-                  <div>
-                    <strong>{app.name}</strong>
-                    <span>{app.category}</span>
+              {currentApps
+                .filter((app) => isCatalogProduct(app.id))
+                .map((app) => (
+                  <div className="launcher-preview-app" key={app.id}>
+                    <img src={app.image} alt="" width="68" height="68" />
+                    <div>
+                      <strong>{app.name}</strong>
+                      <span>{app.category}</span>
+                    </div>
+                    <span className="launcher-preview-status">
+                      <AppStatus app={app} />
+                    </span>
                   </div>
-                  <span className="launcher-preview-status">
-                    <AppStatus app={app} />
-                  </span>
-                </div>
-              ))}
+                ))}
             </div>
             <div className="launcher-preview-bottom">
               <Grid2X2 size={15} /> Uma biblioteca para construir suas ideias{' '}
