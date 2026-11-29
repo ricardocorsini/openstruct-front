@@ -16,7 +16,7 @@ export const manualReview = {
     'ricardocorsini/k-struct': 'ddcb851bf2cbcc51bdb1b303f91174a74b53288d',
     'ricardocorsini/white-board-struct': 'e130e948869ffdf4a6b37150e85470c18c8ace83',
     'ricardocorsini/revisa-struct': 'bd2a9d1c5dc8a3680be525d5758ec66d45d1ed47',
-    'ricardocorsini/math-struct': 'bccccea2fdc37d4b53b79fe5894333b87471a0d8',
+    'ricardocorsini/math-struct': 'bdef313ced460ce39dffc53cee91a4b12966c779',
     'ricardocorsini/openstruct-catalog': 'a527a902cb35299c334e01564e83e798cd64c048',
   },
 };
