@@ -15,7 +15,7 @@ const kstructAssets =
   'https://github.com/ricardocorsini/openstruct-catalog/releases/download/kstruct-v0.3.0';
 
 const revisaRepo = 'https://github.com/ricardocorsini/revisa-struct';
-const revisaSource = 'bd2a9d1c5dc8a3680be525d5758ec66d45d1ed47';
+const revisaSource = '6a9ceb96401d6b349f754483b1572044327eddb0';
 const revisaSourceUrl = `${revisaRepo}/blob/${revisaSource}`;
 const exploraRepo = 'https://github.com/ricardocorsini/explora-struct';
 const exploraSource = '43a3da66389928ff83542643580204df427e40aa';
@@ -590,7 +590,7 @@ export const apps: AppEntry[] = [
     id: 'revisastruct',
     name: 'RevisaStruct',
     category: 'Revisão de documentos',
-    description: 'Marque pranchas e memórias de cálculo em PDF, acompanhe respostas e exporte um relatório ilustrado.',
+    description: 'Agrupe marcações em pranchas e memórias de cálculo, localize pendências e exporte um relatório pesquisável.',
     color: 'vermilion',
     symbol: 'frame',
     number: '12',
@@ -603,27 +603,27 @@ export const apps: AppEntry[] = [
     repository: { url: revisaRepo, branch: 'master', visibility: 'public' },
     documentation: { url: `${revisaSourceUrl}/README.md`, ref: revisaSource },
     license: { spdx: 'MIT', url: `${revisaSourceUrl}/LICENSE`, ref: revisaSource },
-    code: { version: '0.1.0', url: `${revisaSourceUrl}/package.json`, ref: revisaSource },
+    code: { version: '0.2.0', url: `${revisaSourceUrl}/package.json`, ref: revisaSource },
     distribution: {
-      version: '0.1.0',
-      sourceTag: 'v0.1.0',
+      version: '0.2.0',
+      sourceTag: 'v0.2.0',
       sourceCommit: revisaSource,
       channel: 'stable',
-      publishedAt: '2026-11-29T11:22:00Z',
+      publishedAt: '2026-11-29T22:11:31Z',
       releaseUrl:
-        'https://github.com/ricardocorsini/openstruct-catalog/releases/tag/revisastruct-v0.1.0',
+        'https://github.com/ricardocorsini/openstruct-catalog/releases/tag/revisastruct-v0.2.0',
       platforms: [
         {
           os: 'linux',
           arch: 'x86_64',
           format: 'AppImage',
-          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/revisastruct-v0.1.0/revisastruct-0.1.0-linux-x86_64.AppImage',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/revisastruct-v0.2.0/revisastruct-0.2.0-linux-x86_64.AppImage',
         },
         {
           os: 'windows',
           arch: 'x86_64',
           format: 'exe',
-          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/revisastruct-v0.1.0/revisastruct-0.1.0-windows-x86_64.exe',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/revisastruct-v0.2.0/revisastruct-0.2.0-windows-x86_64.exe',
         },
       ],
     },
@@ -633,8 +633,8 @@ export const apps: AppEntry[] = [
         { kind: 'description', url: `${revisaSourceUrl}/README.md`, ref: revisaSource },
         {
           kind: 'distribution',
-          url: 'https://github.com/ricardocorsini/openstruct-catalog/blob/54fa7cff522faa64cb8a1bfd5ab96e151c8393c4/catalog.signed.json',
-          ref: '54fa7cff522faa64cb8a1bfd5ab96e151c8393c4',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/blob/cabddeaa321c4e2890480c6d551ef8f7eb03c18f/catalog.signed.json',
+          ref: 'cabddeaa321c4e2890480c6d551ef8f7eb03c18f',
         },
       ],
     },
