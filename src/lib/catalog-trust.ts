@@ -47,6 +47,12 @@ export const PRODUCT_POLICIES = {
     tagPrefix: 'mathstruct-v',
     keyId: 'launcher-packages-v1',
   },
+  revisastruct: {
+    sourceRepo: 'ricardocorsini/revisa-struct',
+    releaseRepo: 'ricardocorsini/openstruct-catalog',
+    tagPrefix: 'revisastruct-v',
+    keyId: 'launcher-packages-v1',
+  },
   kstruct: {
     sourceRepo: 'ricardocorsini/k-struct',
     releaseRepo: 'ricardocorsini/openstruct-catalog',

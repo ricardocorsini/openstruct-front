@@ -116,6 +116,17 @@ export const contributionPolicies: Record<PublicRepository, ContributionPolicy> 
     reviewedRef: 'bccccea2fdc37d4b53b79fe5894333b87471a0d8',
     reviewedAt: '2026-11-28',
   },
+  'ricardocorsini/revisa-struct': {
+    labels: ['good first issue', 'help wanted'],
+    guide: {
+      url: 'https://github.com/ricardocorsini/revisa-struct/blob/bd2a9d1c5dc8a3680be525d5758ec66d45d1ed47/README.md#desenvolvimento',
+      label: 'Como executar o projeto no README',
+    },
+    documentation:
+      'https://github.com/ricardocorsini/revisa-struct/blob/bd2a9d1c5dc8a3680be525d5758ec66d45d1ed47/README.md',
+    reviewedRef: 'bd2a9d1c5dc8a3680be525d5758ec66d45d1ed47',
+    reviewedAt: '2026-11-29',
+  },
   'ricardocorsini/openstruct-catalog': {
     labels: ['good first issue', 'help wanted'],
     guide: {

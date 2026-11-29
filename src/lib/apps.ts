@@ -14,6 +14,9 @@ const kstructReleaseUrl =
 const kstructAssets =
   'https://github.com/ricardocorsini/openstruct-catalog/releases/download/kstruct-v0.3.0';
 
+const revisaRepo = 'https://github.com/ricardocorsini/revisa-struct';
+const revisaSource = 'bd2a9d1c5dc8a3680be525d5758ec66d45d1ed47';
+const revisaSourceUrl = `${revisaRepo}/blob/${revisaSource}`;
 const exploraRepo = 'https://github.com/ricardocorsini/explora-struct';
 const exploraSource = '43a3da66389928ff83542643580204df427e40aa';
 const exploraSourceUrl = `${exploraRepo}/blob/${exploraSource}`;
@@ -581,6 +584,29 @@ export const apps: AppEntry[] = [
     editorial: {
       reviewedAt: '2026-11-28',
       sources: [{ kind: 'description', url: `${exploraSourceUrl}/README.md`, ref: exploraSource }],
+    },
+  },
+  {
+    id: 'revisastruct',
+    name: 'RevisaStruct',
+    category: 'Revisão de documentos',
+    description: 'Marque pranchas e memórias de cálculo em PDF, acompanhe respostas e exporte um relatório ilustrado.',
+    color: 'vermilion',
+    symbol: 'frame',
+    number: '12',
+    route: '/apps/revisastruct',
+    previewAnchor: '#revisao',
+    image: '/assets/revisastruct-christine.webp',
+    imageAlt: 'Christine de Pizan apontando uma correção sobre fundo vermelhão',
+    stage: 'current',
+    maturity: 'development',
+    repository: { url: revisaRepo, branch: 'master', visibility: 'public' },
+    documentation: { url: `${revisaSourceUrl}/README.md`, ref: revisaSource },
+    license: { spdx: 'MIT', url: `${revisaSourceUrl}/LICENSE`, ref: revisaSource },
+    code: { version: '0.1.0', url: `${revisaSourceUrl}/package.json`, ref: revisaSource },
+    editorial: {
+      reviewedAt: '2026-11-29',
+      sources: [{ kind: 'description', url: `${revisaSourceUrl}/README.md`, ref: revisaSource }],
     },
   },
   {

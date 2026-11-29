@@ -75,6 +75,7 @@ test('snapshots anteriores preservam fontes conhecidas e acrescentam apps sem in
     'ricardocorsini/k-struct',
     'ricardocorsini/white-board-struct',
     'ricardocorsini/math-struct',
+    'ricardocorsini/revisa-struct',
   ];
   old.repositories = old.repositories.filter((repo) => !added.includes(repo.repository));
   const migrated = validateGithubSnapshot(old);

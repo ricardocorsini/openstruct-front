@@ -45,6 +45,7 @@ test('uma consulta por sessão é compartilhada, com carregamento e data por apl
     'kstruct',
     'whiteboardstruct',
     'mathstruct',
+    'revisastruct',
   ]);
   for (const id of CATALOG_IDS) {
     const product = store.getSnapshot().products[id];

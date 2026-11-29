@@ -17,6 +17,7 @@ export const GITHUB_REPOSITORIES = [
   'ricardocorsini/k-struct',
   'ricardocorsini/white-board-struct',
   'ricardocorsini/math-struct',
+  'ricardocorsini/revisa-struct',
   'ricardocorsini/openstruct-catalog',
 ] as const;
 export type PublicRepository = (typeof GITHUB_REPOSITORIES)[number];
@@ -26,6 +27,7 @@ const REPOSITORIES_ADDED_AFTER_INITIAL_SNAPSHOT = new Set<PublicRepository>([
   'ricardocorsini/k-struct',
   'ricardocorsini/white-board-struct',
   'ricardocorsini/math-struct',
+  'ricardocorsini/revisa-struct',
 ]);
 export const ACTIVITY_KINDS = ['issues', 'pulls', 'milestones', 'contributors'] as const;
 export type ActivityKind = (typeof ACTIVITY_KINDS)[number];

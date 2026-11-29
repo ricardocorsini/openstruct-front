@@ -19,6 +19,7 @@ test('inclui os editores entre os produtos atuais e mantém somente duas propost
       ['WhiteboardStruct', '/apps/whiteboardstruct'],
       ['MathStruct', '/apps/mathstruct'],
       ['ExploraStruct', '/apps/explorastruct'],
+      ['RevisaStruct', '/apps/revisastruct'],
     ],
   );
   const planned = apps.filter((app) => app.stage === 'planned');
@@ -26,7 +27,7 @@ test('inclui os editores entre os produtos atuais e mantém somente duas propost
     planned.map((app) => app.name),
     ['AnchorStruct', 'SlopeStruct'],
   );
-  assert.equal(apps.length, 11);
+  assert.equal(apps.length, 12);
   assert.deepEqual(
     planned.map((app) => app.number),
     ['07', '08'],
