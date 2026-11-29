@@ -161,7 +161,11 @@ test('disponibilidade não promove a versão de código nem implica maturidade e
     'windows',
   ]);
   const math = getCurrentApp('mathstruct');
-  assert.equal(math.distribution.version, '0.1.0');
+  assert.equal(math.distribution.version, '0.2.0');
+  assert.equal(math.distribution.sourceTag, 'v0.2.0');
+  assert.equal(math.code.version, math.distribution.version);
+  assert.equal(math.documentation.ref, math.distribution.sourceCommit);
+  assert.deepEqual(math.distribution.platforms.map(({ os }) => os).sort(), ['linux', 'windows']);
   assert.equal(getAppStatus(math), 'Disponível para desktop');
   for (const app of currentApps.filter((item) => item.distribution)) {
     assert.equal(getAppStatus(app), 'Disponível para desktop');

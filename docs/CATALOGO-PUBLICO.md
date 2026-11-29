@@ -67,9 +67,9 @@ estado e orçamento de chamadas, inclusive em React StrictMode.
 - `localStorage` guarda o envelope assinado e a data por produto, nunca um objeto
   normalizado tratado como confiável. Cada envelope é reverificado ao carregar.
   Cache adulterado, data futura ou bloqueio de armazenamento não libera pacotes.
-- O snapshot `src/data/catalog.signed.json` é a cópia pública real da ref acima,
-  verificada localmente em 07/11/2026 às 10:48:13 UTC. Ele sempre aparece como dado
-  desatualizado até uma consulta bem-sucedida. Também passa pelo verificador antes
+- O snapshot `src/data/catalog.signed.json` é uma cópia do catálogo público assinado.
+  A hora de verificação está em `baseline.checkedAt` no CatalogProvider. O snapshot
+  aparece como dado desatualizado até uma consulta bem-sucedida. Também passa pelo verificador antes
   de servir como alternativa à rede/cache. A suíte de testes valida suas assinaturas.
 - Um catálogo anterior ao `publishedAt` já conhecido para o produto é recusado e
   identificado. A assinatura v1 não contém expiração: sem rede, não há como afirmar

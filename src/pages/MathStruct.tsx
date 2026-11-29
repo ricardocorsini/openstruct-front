@@ -84,10 +84,10 @@ export function MathStruct() {
         </figure>
         <div className="feature-grid">
           <article>
-            <h3>Escreva como na memória</h3>
+            <h3>Da planilha ao cálculo</h3>
             <p>
-              Digite frações, potências e índices em notação matemática ou em uma linha. Use
-              Shift+Enter para começar a próxima equação.
+              Importe um CSV, associe unidades aos cabeçalhos e use uma coluna nas fórmulas. Ao
+              corrigir uma medição, a folha recalcula os resultados que usam aquela coluna.
             </p>
           </article>
           <article>
@@ -98,10 +98,10 @@ export function MathStruct() {
             </p>
           </article>
           <article>
-            <h3>Prepare a entrega em A4</h3>
+            <h3>Prepare a entrega em PDF</h3>
             <p>
-              Organize equações, textos e gráficos na área livre. Abra a vista Páginas para conferir
-              o que vai sair na impressão ou no PDF.
+              Escolha o papel, as margens e as páginas do relatório. Confira na prévia se as
+              equações e os gráficos cabem antes de exportar.
             </p>
           </article>
         </div>
@@ -111,9 +111,8 @@ export function MathStruct() {
           <div className="access-main">
             <h2 id="math-source-title">Abra e edite a memória</h2>
             <p>
-              O arquivo <code>.mathstruct</code> guarda regiões, expressões e unidades. Os exemplos
-              da viga e do oscilador amortecido acompanham o projeto e podem ser alterados no
-              editor.
+              O arquivo <code>.mathstruct</code> guarda regiões, expressões, tabelas e unidades. Os
+              exemplos da viga e do oscilador amortecido podem ser alterados no editor.
             </p>
             <a
               className="text-link"
