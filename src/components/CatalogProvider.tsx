@@ -8,7 +8,7 @@ const CatalogContext = createContext<ReturnType<typeof createCatalogStore> | nul
 export function CatalogProvider({ children }: { children: ReactNode }) {
   const [store] = useState(() =>
     createCatalogStore({
-      baseline: { envelope, checkedAt: '2026-11-29T11:13:40Z' },
+      baseline: { envelope, checkedAt: '2026-11-29T11:22:19Z' },
       readCache: () => localStorage.getItem(CATALOG_CACHE_KEY),
       writeCache: (value) => localStorage.setItem(CATALOG_CACHE_KEY, value),
     }),

@@ -604,9 +604,39 @@ export const apps: AppEntry[] = [
     documentation: { url: `${revisaSourceUrl}/README.md`, ref: revisaSource },
     license: { spdx: 'MIT', url: `${revisaSourceUrl}/LICENSE`, ref: revisaSource },
     code: { version: '0.1.0', url: `${revisaSourceUrl}/package.json`, ref: revisaSource },
+    distribution: {
+      version: '0.1.0',
+      sourceTag: 'v0.1.0',
+      sourceCommit: revisaSource,
+      channel: 'stable',
+      publishedAt: '2026-11-29T11:22:00Z',
+      releaseUrl:
+        'https://github.com/ricardocorsini/openstruct-catalog/releases/tag/revisastruct-v0.1.0',
+      platforms: [
+        {
+          os: 'linux',
+          arch: 'x86_64',
+          format: 'AppImage',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/revisastruct-v0.1.0/revisastruct-0.1.0-linux-x86_64.AppImage',
+        },
+        {
+          os: 'windows',
+          arch: 'x86_64',
+          format: 'exe',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/releases/download/revisastruct-v0.1.0/revisastruct-0.1.0-windows-x86_64.exe',
+        },
+      ],
+    },
     editorial: {
       reviewedAt: '2026-11-29',
-      sources: [{ kind: 'description', url: `${revisaSourceUrl}/README.md`, ref: revisaSource }],
+      sources: [
+        { kind: 'description', url: `${revisaSourceUrl}/README.md`, ref: revisaSource },
+        {
+          kind: 'distribution',
+          url: 'https://github.com/ricardocorsini/openstruct-catalog/blob/54fa7cff522faa64cb8a1bfd5ab96e151c8393c4/catalog.signed.json',
+          ref: '54fa7cff522faa64cb8a1bfd5ab96e151c8393c4',
+        },
+      ],
     },
   },
   {
