@@ -30,9 +30,9 @@ export function WhiteboardStruct() {
               Uma aula inteira em um <em>quadro infinito.</em>
             </h2>
             <p>
-              Comece com uma pergunta, esboce uma ideia e amplie o quadro à medida que a turma
-              participa. Em <strong>Apresentar</strong>, as ferramentas saem da tela e a explicação
-              ganha espaço.
+              Comece com uma pergunta e amplie o quadro à medida que a turma participa. Salve os
+              trechos da aula como cenas e, em <strong>Apresentar</strong>, percorra o roteiro pelas
+              setas. Use <strong>L</strong> para apontar sem marcar o quadro.
             </p>
             <div className="button-row">
               <a className="button button-primary" href={app.previewAnchor}>
@@ -91,8 +91,8 @@ export function WhiteboardStruct() {
             <Pencil aria-hidden="true" />
             <h3>Escreva e desenhe</h3>
             <p>
-              Alterne entre caneta, marca-texto e texto digitado. Ajuste a cor e a espessura do
-              traço para destacar uma passagem.
+              Guarde canetas e marca-textos no estojo. Use 1, 2 e 3 para trocar de favorito e
+              desenhe setas à mão livre para destacar uma direção no croqui.
             </p>
           </article>
           <article>
@@ -105,10 +105,10 @@ export function WhiteboardStruct() {
           </article>
           <article>
             <GitFork aria-hidden="true" />
-            <h3>Conecte as etapas</h3>
+            <h3>Organize o raciocínio</h3>
             <p>
-              Combine formas de processo, decisão e início ou fim. As setas acompanham as formas
-              quando você as move.
+              Ligue as etapas em um fluxograma ou transforme um roteiro em um mapa mental
+              editável. Alterne entre o mapa radial, o organograma e a lista de tópicos.
             </p>
           </article>
         </div>
@@ -125,6 +125,10 @@ export function WhiteboardStruct() {
               quadro inteiro em um arquivo <code>.wbs</code>, inclusive as imagens e os desenhos
               fora da tela. Use <strong>Exportar</strong> para levar uma cópia a outro computador e
               retome a aula em <strong>Abrir arquivo</strong>.
+            </p>
+            <p>
+              Para compartilhar com a turma sem enviar o quadro editável, salve ou copie apenas
+              a seleção, uma cena ou o quadro inteiro como PNG.
             </p>
             <a className="text-link" href={`${app.documentation.url}#arquivo-portátil`}>
               Como funciona o arquivo .wbs <ArrowUpRight size={16} />

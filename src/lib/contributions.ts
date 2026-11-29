@@ -97,13 +97,13 @@ export const contributionPolicies: Record<PublicRepository, ContributionPolicy> 
   'ricardocorsini/white-board-struct': {
     labels: ['good first issue', 'help wanted'],
     guide: {
-      url: 'https://github.com/ricardocorsini/white-board-struct/blob/e130e948869ffdf4a6b37150e85470c18c8ace83/README.md#executar',
+      url: 'https://github.com/ricardocorsini/white-board-struct/blob/8ddddf3c08ae2a134e81f30b31d5259a95ec3b8f/README.md#executar',
       label: 'Como executar o projeto no README',
     },
     documentation:
-      'https://github.com/ricardocorsini/white-board-struct/blob/e130e948869ffdf4a6b37150e85470c18c8ace83/README.md',
-    reviewedRef: 'e130e948869ffdf4a6b37150e85470c18c8ace83',
-    reviewedAt: '2026-11-28',
+      'https://github.com/ricardocorsini/white-board-struct/blob/8ddddf3c08ae2a134e81f30b31d5259a95ec3b8f/README.md',
+    reviewedRef: '8ddddf3c08ae2a134e81f30b31d5259a95ec3b8f',
+    reviewedAt: '2026-11-29',
   },
   'ricardocorsini/math-struct': {
     labels: ['good first issue', 'help wanted'],
