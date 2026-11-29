@@ -14,7 +14,7 @@ export const manualReview = {
     'ricardocorsini/armadura-struct': '8e7dcd726a37ba801c5a1d5fbe89342ebcb67ad5',
     'ricardocorsini/geo-struct': '6fe17367ba9bf85d8ddccc42cbba23631ae58253',
     'ricardocorsini/k-struct': 'ddcb851bf2cbcc51bdb1b303f91174a74b53288d',
-    'ricardocorsini/white-board-struct': 'e130e948869ffdf4a6b37150e85470c18c8ace83',
+    'ricardocorsini/white-board-struct': '8ddddf3c08ae2a134e81f30b31d5259a95ec3b8f',
     'ricardocorsini/revisa-struct': 'bd2a9d1c5dc8a3680be525d5758ec66d45d1ed47',
     'ricardocorsini/math-struct': 'bdef313ced460ce39dffc53cee91a4b12966c779',
     'ricardocorsini/openstruct-catalog': 'a527a902cb35299c334e01564e83e798cd64c048',

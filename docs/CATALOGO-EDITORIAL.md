@@ -4,7 +4,7 @@
 repositórios **públicos**, tags e catálogo de distribuição indicados em cada entrada.
 O registro não contém conteúdo do repositório privado do Launcher.
 Em 28/11/2026, o registro reúne oito produtos atuais e duas propostas planejadas.
-WhiteboardStruct 0.1.0 oferece instalação pelo Launcher e pacotes avulsos para Windows e Linux x86_64.
+WhiteboardStruct 0.2.0 reúne roteiro de cenas, mapas mentais, estojo de canetas e exportação PNG. Oferece atualização pelo Launcher e pacotes avulsos para Windows e Linux x86_64.
 O MathStruct 0.2.0 oferece tabelas CSV, cálculo matricial e prévia de PDF configurável. Pode ser
 usado no navegador ou instalado pelo Launcher em Windows e Linux x86_64.
 
