@@ -18,7 +18,7 @@ const revisaRepo = 'https://github.com/ricardocorsini/revisa-struct';
 const revisaSource = '6a9ceb96401d6b349f754483b1572044327eddb0';
 const revisaSourceUrl = `${revisaRepo}/blob/${revisaSource}`;
 const exploraRepo = 'https://github.com/ricardocorsini/explora-struct';
-const exploraSource = '43a3da66389928ff83542643580204df427e40aa';
+const exploraSource = '61025f352e4f372b6b6755558af2972ec633db77';
 const exploraSourceUrl = `${exploraRepo}/blob/${exploraSource}`;
 const mathRepo = 'https://github.com/ricardocorsini/math-struct';
 const mathSource = 'bdef313ced460ce39dffc53cee91a4b12966c779';
@@ -567,7 +567,7 @@ export const apps: AppEntry[] = [
     id: 'explorastruct',
     name: 'ExploraStruct',
     category: 'Jogos de engenharia',
-    description: 'Jogo 3D para percorrer estruturas de concreto em IFC ou GLB, ativar relés e pilotar um drone.',
+    description: 'Visualizador 3D de IFC e GLB com cortes, medições e vistas salvas. Explore a estrutura a pé ou de drone no jogo.',
     color: 'lime',
     symbol: 'frame',
     number: '11',
@@ -580,9 +580,9 @@ export const apps: AppEntry[] = [
     repository: { url: exploraRepo, branch: 'master', visibility: 'public' },
     documentation: { url: `${exploraSourceUrl}/README.md`, ref: exploraSource },
     license: { spdx: null, url: `${exploraSourceUrl}/README.md`, ref: exploraSource },
-    code: { version: '0.3.0', url: `${exploraSourceUrl}/package.json`, ref: exploraSource },
+    code: { version: '0.4.0', url: `${exploraSourceUrl}/package.json`, ref: exploraSource },
     editorial: {
-      reviewedAt: '2026-11-28',
+      reviewedAt: '2026-11-29',
       sources: [{ kind: 'description', url: `${exploraSourceUrl}/README.md`, ref: exploraSource }],
     },
   },
