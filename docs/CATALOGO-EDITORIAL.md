@@ -7,6 +7,8 @@ Em 28/11/2026, o registro reúne oito produtos atuais e duas propostas planejada
 WhiteboardStruct 0.2.0 reúne roteiro de cenas, mapas mentais, estojo de canetas e exportação PNG. Oferece atualização pelo Launcher e pacotes avulsos para Windows e Linux x86_64.
 O MathStruct 0.2.0 oferece tabelas CSV, cálculo matricial e prévia de PDF configurável. Pode ser
 usado no navegador ou instalado pelo Launcher em Windows e Linux x86_64.
+O ExploraStruct 0.4.0 reúne inspeção de IFC/GLB e jogo de exploração. A página do produto indica
+os pacotes avulsos da release no GitHub, separados da distribuição pelo catálogo assinado do Launcher.
 
 `src/lib/config.ts` guarda somente configuração do site e integrações opcionais de
 implantação. Os tipos, a validação e os rótulos derivados ficam em

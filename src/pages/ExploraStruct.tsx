@@ -5,6 +5,7 @@ import { getCurrentApp } from '../lib/apps';
 import './explorastruct.css';
 
 const app = getCurrentApp('explorastruct');
+const releaseUrl = `${app.repository.url}/releases/tag/v0.4.0`;
 
 export function ExploraStruct() {
   return (
@@ -23,19 +24,22 @@ export function ExploraStruct() {
         <div className="product-intro explora-intro">
           <div>
             <h2>
-              Transforme seu modelo em um <em>cenário jogável.</em>
+              Inspecione o modelo. <em>Depois, entre nele.</em>
             </h2>
             <p>
-              Atravesse a estrutura em terceira pessoa, salte entre lajes e pilote um drone para ver
-              a obra de cima. Comece na Estação Maré ou abra um arquivo IFC ou GLB seu. Para jogar,
-              use teclado e mouse ou controle em um navegador com WebGL 2.
+              Abra um IFC ou GLB para conferir peças, fazer cortes, medir e salvar vistas. No mesmo
+              modelo, escolha por onde começar o Passeio a pé ou explore de drone. Para jogar sem
+              importar um arquivo, comece pela Estação Maré.
             </p>
             <div className="button-row">
               <a
                 className="button button-primary"
                 href="https://explorastruct-openstruct.vercel.app/"
               >
-                Jogar no navegador <ArrowUpRight size={16} />
+                Abrir no navegador <ArrowUpRight size={16} />
+              </a>
+              <a className="button button-outline" href={releaseUrl}>
+                Downloads e notas da 0.4.0 <ArrowUpRight size={16} />
               </a>
               <a className="button button-outline" href={app.previewAnchor}>
                 Conhecer a Estação Maré <ArrowDown size={16} />
@@ -84,13 +88,14 @@ export function ExploraStruct() {
         </figure>
         <div className="feature-grid">
           <article>
-            <h3>Entre no seu modelo</h3>
+            <h3>Inspecione seu modelo</h3>
             <p>
-              Em <strong>Abrir modelo</strong>, escolha um IFC ou GLB. Confira a unidade e as
-              dimensões em metros antes de entrar. O arquivo é processado no seu computador.
+              Em <strong>Abrir modelo</strong>, confirme a unidade e entre em Inspecionar. Filtre o IFC
+              por pavimento ou classe, isole peças e salve o corte e os apontamentos na sua vista.
+              O arquivo é processado no seu computador.
             </p>
             <a className="text-link" href={app.documentation.url}>
-              Controles e instalação no computador <ArrowUpRight size={15} />
+              Guias de inspeção, jogo e instalação <ArrowUpRight size={15} />
             </a>
           </article>
           <article>
@@ -104,8 +109,8 @@ export function ExploraStruct() {
           <article>
             <h3>Experimente o pavilhão IFC</h3>
             <p>
-              O exemplo tem duas lajes e uma escada. Ao ler a unidade do arquivo, o jogo mostra
-              12,00 m de largura, 8,00 m de profundidade e 3,40 m de altura.
+              Use a unidade do arquivo, filtre a Galeria e meça a borda de 12 m da laje. Depois,
+              marque um ponto no minimapa para iniciar o Passeio no pavimento.
             </p>
             <a
               className="text-link"
