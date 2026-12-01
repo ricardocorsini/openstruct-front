@@ -5,7 +5,7 @@ import { getCurrentApp } from '../lib/apps';
 import './explorastruct.css';
 
 const app = getCurrentApp('explorastruct');
-const releaseUrl = `${app.repository.url}/releases/tag/v0.4.0`;
+const releaseUrl = `${app.repository.url}/releases/latest`;
 
 export function ExploraStruct() {
   return (
@@ -32,14 +32,8 @@ export function ExploraStruct() {
               importar um arquivo, comece pela Estação Maré.
             </p>
             <div className="button-row">
-              <a
-                className="button button-primary"
-                href="https://explorastruct-openstruct.vercel.app/"
-              >
-                Abrir no navegador <ArrowUpRight size={16} />
-              </a>
-              <a className="button button-outline" href={releaseUrl}>
-                Downloads e notas da 0.4.0 <ArrowUpRight size={16} />
+              <a className="button button-primary" href={releaseUrl}>
+                Baixar ExploraStruct <ArrowUpRight size={16} />
               </a>
               <a className="button button-outline" href={app.previewAnchor}>
                 Conhecer a Estação Maré <ArrowDown size={16} />

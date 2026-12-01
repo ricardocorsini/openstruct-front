@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowDown, ArrowLeft } from 'lucide-react';
 import { AppStatus } from '../components/AppStatus';
 import { ProductInstallation } from '../components/ProductInstallation';
 import { getCurrentApp } from '../lib/apps';
@@ -27,12 +27,14 @@ export function RevisaStruct() {
               texto. Reúna várias marcas no mesmo apontamento e localize pendências por texto,
               autor, página ou situação.
             </p>
-            <a className="button button-primary" href="https://revisastruct-openstruct.vercel.app/">
-              Abrir RevisaStruct no navegador
-            </a>{' '}
-            <a className="button button-outline" href={app.repository.url}>
-              Ver no GitHub
-            </a>
+            <div className="button-row">
+              <a className="button button-primary" href="#instalar">
+                Opções de instalação <ArrowDown size={16} />
+              </a>
+              <a className="button button-outline" href={app.repository.url}>
+                Ver no GitHub
+              </a>
+            </div>
           </div>
           <img
             className="math-portrait"
@@ -50,7 +52,9 @@ export function RevisaStruct() {
           o PDF comentado com o relatório anexo ou o relatório avulso pesquisável, com os apontamentos
           e os recortes dos detalhes.
         </p>
-        <ProductInstallation app={app} />
+        <div id="instalar">
+          <ProductInstallation app={app} />
+        </div>
       </section>
     </>
   );

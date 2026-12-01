@@ -1,7 +1,6 @@
 import { ArrowDown, ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ProductInstallation } from '../components/ProductInstallation';
-import { useProductAvailability } from '../components/CatalogProvider';
 import { AppStatus } from '../components/AppStatus';
 import { getCurrentApp } from '../lib/apps';
 import './mathstruct.css';
@@ -9,7 +8,6 @@ import './mathstruct.css';
 const app = getCurrentApp('mathstruct');
 
 export function MathStruct() {
-  const product = useProductAvailability(app.id);
   return (
     <>
       <section className="product-hero container math-hero">
@@ -33,8 +31,8 @@ export function MathStruct() {
               alterar um dado de entrada, a folha recalcula os resultados que dependem dele.
             </p>
             <div className="button-row">
-              <a className="button button-primary" href="https://mathstruct-openstruct.vercel.app/">
-                Abrir MathStruct no navegador <ArrowUpRight size={16} />
+              <a className="button button-primary" href="#instalar">
+                Opções de instalação <ArrowDown size={16} />
               </a>
               <a className="button button-outline" href={app.previewAnchor}>
                 Ver a viga em cálculo <ArrowDown size={16} />
@@ -121,16 +119,9 @@ export function MathStruct() {
               Ver os arquivos de exemplo <ArrowUpRight size={16} />
             </a>
           </div>
-          <div className="access-secondary">
+          <div className="access-secondary" id="instalar">
             <h3>MathStruct no computador</h3>
-            {product?.status === 'ready' && product.release ? (
-              <ProductInstallation app={app} />
-            ) : (
-              <p>
-                Consulte o <a href={app.documentation.url + '#experimentar'}>guia de execução</a>{' '}
-                para abrir o editor localmente ou compilar o aplicativo para Windows e Linux.
-              </p>
-            )}
+            <ProductInstallation app={app} />
             <a className="text-link" href={app.repository.url}>
               MathStruct no GitHub <ArrowUpRight size={16} />
             </a>
